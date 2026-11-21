@@ -203,6 +203,9 @@ paid plans start at €9.90/month.
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.74
+- New: short articles built from our saved results, where the same question was put to 7 AI models in two languages and the answers and levels of agreement are compared. Available in English and Slovak.
+
 ## v0.9.67
 - Fixed: in some answers one of the seven AI models could be missing. All seven models answer again.
 - New: simple pages showing what 7 AI models answered to everyday questions, such as which phone or console to pick and what the difference is between two common things. Available in English, Slovak, Czech, Spanish, German, French, Italian, Polish, Russian and Hungarian, with questions chosen separately for each language.
