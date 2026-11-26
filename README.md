@@ -203,6 +203,9 @@ paid plans start at €9.90/month.
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.75
+- New: a "Back to top" button in the app. It appears after you scroll down and takes you back to the top of the page with one tap. Its label is available in 10 languages.
+
 ## v0.9.74
 - New: short articles built from our saved results, where the same question was put to 7 AI models in two languages and the answers and levels of agreement are compared. Available in English and Slovak.
 
