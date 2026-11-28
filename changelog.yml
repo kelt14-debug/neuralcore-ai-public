@@ -195,3 +195,10 @@ entries:
     date: "2026-11-26"
     summary:
       - "New: a \"Back to top\" button in the app. It appears after you scroll down and takes you back to the top of the page with one tap. Its label is available in 10 languages."
+
+  - version: "0.9.78"
+    date: "2026-11-28"
+    summary:
+      - "Improved: in the app, the attachment button and the labels under each model's answer now appear in your language, in all 10 languages."
+      - "Fixed: the Slovak and Hungarian plan descriptions and the welcome email showed an outdated free allowance. They now show the current one."
+      - "Fixed: the Security link in our website menu now opens the security page."

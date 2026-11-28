@@ -1,0 +1,4 @@
+title: NeuralCore AI
+defaults:
+  - scope: {path: ""}
+    values: {image: /assets/og-image.png}

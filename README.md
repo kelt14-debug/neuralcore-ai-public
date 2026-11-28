@@ -1,4 +1,4 @@
-30 days of NeuralCore AI PRO free, no credit card required: https://neuralcore-ai.com
+Without registration — 20 questions per day until further notice: https://neuralcore-ai.com
 
 ---
 
@@ -6,7 +6,7 @@
 
 # 🧠 NeuralCore AI
 
-## Don't trust just one AI. Ask 7 at once — get one answer you can trust.
+## Don't rely on just one AI. Ask 7 at once and compare their answers.
 
 **OpenAI • Claude • Gemini • Grok • Groq • DeepSeek • Mistral**
 
@@ -18,33 +18,15 @@
 
 ---
 
-⭐ Star this repo if you think solo builders + AI partners can ship real products.
-
 🌐 Website: https://neuralcore-ai.com
 
 🚀 Launch App: https://app.neuralcore-ai.com
 
 ---
 
-## Why I built this
-
-NeuralCore AI runs 7 AI providers in parallel — OpenAI, Claude, Gemini, Grok,
-Groq, DeepSeek and Mistral — scores their agreement, and synthesizes one
-fact-checked answer, across a production platform serving 10 languages with
-its own CI/CD pipeline. I built it end to end, working with Claude
-(Anthropic) as my AI pair-programmer.
-
-I'm not chasing investors or big profit — I cover the AI token costs myself.
-What I wanted to prove is simple: today, a solo builder with the right AI
-partner and Python can ship real production infrastructure — parallel
-provider orchestration, consensus scoring, a multilingual interface — not
-just a prototype. And along the way, maybe help a few people make sense of
-conflicting AI answers.
-
-**Don't trust just one AI.** NeuralCore AI sends your question to 7 AI models
-at once — GPT-4o mini, Claude, Gemini, Grok, Groq, DeepSeek and Mistral — and shows
-you where they agree. The result is one answer with a trust score, not a
-guess from a single model. If one AI hallucinates, the other six reveal it.
+NeuralCore AI sends your question to 7 AI models at once — GPT-4o mini, Claude,
+Gemini, Grok, Groq, DeepSeek and Mistral — and shows you where they agree.
+Agreement between models is not proof.
 
 ---
 
@@ -93,17 +75,8 @@ Native support for 10 languages: Slovak, Czech, English, German, Polish,
 French, Russian, Spanish, Hungarian, Italian. Language is detected
 automatically.
 
-### 🔍 Real-Time Information
-Integrated web search for weather, news, exchange rates and current events.
-
-### 📄 Document & File Analysis
-Work with PDF, DOCX, XLSX and images directly inside the platform.
-
 ### 📱 Mobile Friendly
-Built mobile-first — most users access NeuralCore AI from a phone.
-
-### 🔐 GDPR-Compliant, EU-Based
-Operated by JGOGROUP s.r.o. (Slovakia). EU servers, encrypted connections.
+Built mobile-first for phones and desktops.
 
 ---
 
@@ -111,15 +84,12 @@ Operated by JGOGROUP s.r.o. (Slovakia). EU servers, encrypted connections.
 
 | Plan     | Price        | Daily Queries | Models     |
 | -------- | ------------ | -------------- | ---------- |
-| Free     | €0           | 5/day          | 7 models   |
+| Free     | €0           | 20/day         | 7 models   |
 | Classic  | €9.90/month  | 25/day         | 7 models   |
 | Pro      | €19.90/month | 50/day         | 7 models   |
 | Business | €39.90/month | 150/day        | 7 models   |
 
 No credit card needed for the free tier.
-
-New accounts get full PRO access free for 30 days — no credit card required.
-After the trial, you can continue on the Free plan or upgrade.
 
 ---
 
@@ -148,9 +118,6 @@ private. This repository is for product presentation and documentation only.
 ### AI Comparison
 ![AI Comparison](assets/model-comparison.png)
 
-### Pricing
-![Pricing](assets/Pricing.png)
-
 ### Mobile Experience
 ![Mobile](assets/mobile-view.png)
 
@@ -163,18 +130,16 @@ No. It's a platform that asks 7 existing AI models at once and shows you
 where they agree, with one synthesized answer and a trust score.
 
 **Why not just use ChatGPT or Gemini directly?**
-You still can — NeuralCore AI isn't a replacement, it's a check. For
-questions where being wrong matters, asking 7 models is more reliable than
-trusting one.
+You still can — NeuralCore AI isn't a replacement. It lets you compare the
+answers of 7 models before you decide.
 
 **Which AI models are supported?**
 GPT-4o mini (OpenAI), Claude (Anthropic), Gemini (Google), Grok (xAI), Groq,
 DeepSeek and Mistral.
 
 **Is it free?**
-New accounts get full PRO access free for 30 days, no credit card required.
-After that, there's a permanent free tier (20 queries/day) or you can upgrade —
-paid plans start at €9.90/month.
+Yes: 20 questions per day without registration until further notice. Paid
+plans start at €9.90/month.
 
 ---
 
@@ -203,6 +168,11 @@ paid plans start at €9.90/month.
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.78
+- Improved: in the app, the attachment button and the labels under each model's answer now appear in your language, in all 10 languages.
+- Fixed: the Slovak and Hungarian plan descriptions and the welcome email showed an outdated free allowance. They now show the current one.
+- Fixed: the Security link in our website menu now opens the security page.
+
 ## v0.9.75
 - New: a "Back to top" button in the app. It appears after you scroll down and takes you back to the top of the page with one tap. Its label is available in 10 languages.
 
@@ -340,15 +310,8 @@ paid plans start at €9.90/month.
 
 ## About
 
-NeuralCore AI was built solo, in Slovakia, working with Claude as an AI
-pair-programmer — from parallel multi-provider orchestration and
-agreement/trust scoring to a 10-language interface and production CI/CD on a
-Linux VPS. Not a funded startup — a working proof that today, the right AI
-partner and Python let a solo builder ship real production infrastructure.
-
-**Don't trust just one AI. Ask 7 — get one answer you can trust.**
-
-Built in Slovakia 🇸🇰 — by Július, JGOGROUP s.r.o.
+NeuralCore AI sends one question to 7 AI models at once and shows where they
+agree. Agreement between models is not proof.
 
 ---
 
