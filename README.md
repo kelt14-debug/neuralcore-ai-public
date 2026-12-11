@@ -1,167 +1,146 @@
-Without registration — 20 questions per day until further notice: https://neuralcore-ai.com
-
----
-
 ![NeuralCore AI](assets/home_en.png)
 
-# 🧠 NeuralCore AI
+# NeuralCore AI — the AI assistant that asks 7 AI models at once
 
-## Don't rely on just one AI. Ask 7 at once and compare their answers.
+**Don't rely on one AI. NeuralCore AI asks 7 AI models the same question, compares their answers, and shows you where they agree and where they disagree, so you can evaluate how reliable an answer is.**
 
-**OpenAI • Claude • Gemini • Grok • Groq • DeepSeek • Mistral**
+**GPT-4o mini • Claude • Gemini • Grok • Groq • DeepSeek • Mistral**
 
+[![Try the app](https://img.shields.io/badge/🚀_Try_the_app-app.neuralcore--ai.com-0099FF?style=for-the-badge)](https://app.neuralcore-ai.com)
 [![Website](https://img.shields.io/badge/🌐_Website-neuralcore--ai.com-00E5FF?style=for-the-badge)](https://neuralcore-ai.com)
-[![Application](https://img.shields.io/badge/🚀_Launch_App-app.neuralcore--ai.com-0099FF?style=for-the-badge)](https://app.neuralcore-ai.com)
-[![Languages](https://img.shields.io/badge/🌍_Languages-10-7B61FF?style=for-the-badge)]()
-[![AI Providers](https://img.shields.io/badge/🤖_AI_Providers-7-0099FF?style=for-the-badge)]()
-[![Status](https://img.shields.io/badge/Status-Production-success?style=for-the-badge)]()
+![Languages](https://img.shields.io/badge/🌍_Languages-10-7B61FF?style=for-the-badge)
+![AI models](https://img.shields.io/badge/🤖_AI_models-7-0099FF?style=for-the-badge)
+
+Without registration — 20 questions per day until further notice.
 
 ---
 
-🌐 Website: https://neuralcore-ai.com
+## AI now has a face
 
-🚀 Launch App: https://app.neuralcore-ai.com
+<p align="center">
+  <img src="assets/assistant-mobile.png" alt="NeuralCore AI assistant start screen on a phone" width="260">
+  &nbsp;
+  <img src="assets/assistant-first-answer.png" alt="First answer from one model, marked as not checked yet" width="260">
+  &nbsp;
+  <img src="assets/assistant-agreement.png" alt="Final answer with agreement between models and contradiction risk" width="260">
+</p>
 
----
+NeuralCore AI opens with an AI assistant you can talk to. Type your question or say it out loud, and the assistant reads the answer back to you. In the background, your question goes to 7 AI models at the same time. You see the first answer from one model within seconds, clearly marked as not checked yet. Then the models' answers are compared and you get one combined answer, with sources where available, and an evaluation: how many models were compared, how much they agree, and how high the risk of contradiction is.
 
-NeuralCore AI sends your question to 7 AI models at once — GPT-4o mini, Claude,
-Gemini, Grok, Groq, DeepSeek and Mistral — and shows you where they agree.
-Agreement between models is not proof.
-
----
-
-## How it's different
-
-Most "AI comparison" tools just put outputs side by side and leave the
-guessing to you. NeuralCore AI goes one step further:
-
-* Sends one prompt to all 7 providers simultaneously
-* Compares their answers for agreement, not just text
-* Shows a trust score based on how much the models agree
-* Flags when models disagree, so you know a topic is uncertain or disputed
-* Synthesizes one final answer with fact-checking and citations
-
-Instead of guessing which AI is right, you see *where they agree* — and
-that's a more honest signal than any single model's confidence.
+It is not another chatbot and not just a window into several AI services. It is a multi-model AI that compares answers so you don't have to check each AI yourself.
 
 ---
 
-## Supported AI Providers
+## Why compare multiple AI models?
 
-* OpenAI (GPT-4o mini)
-* Anthropic (Claude)
-* Google (Gemini)
-* xAI (Grok)
-* Groq
-* DeepSeek
-* Mistral AI
+Every AI model can sound confident and still be wrong. When several independent models give the same answer, it is a useful signal. When they disagree, it tells you the topic is uncertain or disputed and worth checking.
 
-More providers are added as they become relevant.
+> **Agreement between models is an indicator, not proof.** Models often learn from the same sources, so they can share the same mistake. For numbers, dates, prices and legal matters, always check the primary source. NeuralCore AI shows this note next to the agreement score.
 
 ---
 
 ## Key Features
 
-### 🧠 Trust Score, Not Just Comparison
-See where 7 AI models agree and where they don't — with one synthesized,
-fact-checked answer at the end.
+### 🤖 AI assistant with a face
+A conversational start screen with a visual AI assistant. It shows what it is doing (listening, analysing, speaking) and which models have already answered. Works on phones and computers.
 
-### 💬 Conversation Mode
-Hold full conversations with memory and context. Every follow-up builds on
-previous turns while keeping the multi-model comparison.
+### 🧠 Seven AI models working together
+One question is sent to GPT-4o mini, Claude, Gemini, Grok, Groq, DeepSeek and Mistral at the same time. Every plan, including the free one, uses all 7 models.
 
-### 🌍 Multilingual Platform
-Native support for 10 languages: Slovak, Czech, English, German, Polish,
-French, Russian, Spanish, Hungarian, Italian. Language is detected
-automatically.
+### ⚖️ AI consensus and disagreement analysis
+The answers are compared for meaning, not just wording. You see the agreement between models (agreement score, also called trust score), the contradiction risk, and which model gave the best answer. When models disagree strongly, you are told why a single model's answer is shown instead of a combined one.
 
-### 📱 Mobile Friendly
-Built mobile-first for phones and desktops.
+### 🎙️ Voice AI assistant
+Ask by voice and listen to the answer. Your browser turns your voice into text, and your voice is not sent to our server. The assistant reads a short version aloud and you can play the full answer with one tap.
+
+### ⚡ First answer fast, verified answer next
+While the 7 models are still being compared, the assistant shows a first answer from one model, clearly marked as not checked yet. It is replaced by the combined, checked answer as soon as it is ready.
+
+### 🌍 10 languages
+Slovak, Czech, English, German, Polish, French, Russian, Spanish, Hungarian and Italian. The answer comes in the language of your question.
+
+### 📱 Mobile-friendly
+Built mobile-first. You can add the app to your phone's home screen, and sign in or create an account right on the assistant screen.
+
+### 💬 Classic view with conversation history
+Prefer a detailed layout? The classic view shows each model's individual answer and keeps your conversation context for follow-up questions.
+
+---
+
+## How it works
+
+1. **Ask** — type or speak your question.
+2. **7 AI models answer** — your question goes to all 7 models at the same time.
+3. **First answer** — you see one model's answer right away, marked as not checked yet.
+4. **Compare** — the answers are compared for agreement and contradictions, and checked against web sources where relevant.
+5. **Result** — one combined answer with sources where available, agreement score and contradiction risk. The assistant reads it to you.
+
+---
+
+## Screenshots
+
+| Assistant on a computer | Sign in on the assistant screen |
+| --- | --- |
+| <img src="assets/assistant-desktop.png" alt="NeuralCore AI assistant on a computer" width="480"> | <img src="assets/assistant-sign-in.png" alt="Sign in or create an account on the assistant screen" width="220"> |
+
+**Website**
+
+![NeuralCore AI website](assets/homepage-hero.png)
+
+**Saved comparison page: the same question answered by 7 AI models**
+
+![What each AI model answered](assets/model-comparison.png)
 
 ---
 
 ## Pricing
 
-| Plan     | Price        | Daily Queries | Models     |
-| -------- | ------------ | -------------- | ---------- |
-| Free     | €0           | 20/day         | 7 models   |
-| Classic  | €9.90/month  | 25/day         | 7 models   |
-| Pro      | €19.90/month | 50/day         | 7 models   |
-| Business | €39.90/month | 150/day        | 7 models   |
+| Plan     | Price        | Questions per day | AI models |
+| -------- | ------------ | ----------------- | --------- |
+| Free     | €0           | 20                | 7         |
+| Classic  | €9.90/month  | 25                | 7         |
+| Pro      | €19.90/month | 50                | 7         |
+| Business | €39.90/month | 150               | 7         |
 
-No credit card needed for the free tier.
-
----
-
-## Architecture
-
-**Frontend:** Streamlit, HTML, CSS, JavaScript
-**Backend:** Python — parallel provider calls, agreement scoring, fact-checking
-**Infrastructure:** Linux VPS, nginx, SSL/TLS, MariaDB, GitHub Actions CI/CD
-
-Backend source code, the consensus algorithm and infrastructure remain
-private. This repository is for product presentation and documentation only.
-
----
-
-## Platform Preview
-
-### Homepage
-![Homepage](assets/homepage-hero.png)
-
-### How It Works
-![How it works](assets/How%20it%20works.png)
-
-### Dashboard
-![Dashboard](assets/app-dashboard.png)
-
-### AI Comparison
-![AI Comparison](assets/model-comparison.png)
-
-### Mobile Experience
-![Mobile](assets/mobile-view.png)
+No credit card needed for the free plan. Without registration — 20 questions per day until further notice.
 
 ---
 
 ## Frequently Asked Questions
 
 **Is NeuralCore AI another AI model?**
-No. It's a platform that asks 7 existing AI models at once and shows you
-where they agree, with one synthesized answer and a trust score.
+No. It asks 7 existing AI models at once, compares their answers and shows you where they agree, with one combined answer and an evaluation.
+
+**How is it different from a chatbot?**
+A chatbot gives you one model's answer. NeuralCore AI compares 7 models and tells you how much they agree and how high the risk of contradiction is.
+
+**Does agreement mean the answer is correct?**
+No. Agreement is an indicator, not proof. Models can share the same mistake, so check important facts against the primary source.
+
+**Can I talk to it?**
+Yes. Tap the microphone and speak; the assistant reads the answer back to you. Voice input depends on your browser.
 
 **Why not just use ChatGPT or Gemini directly?**
-You still can — NeuralCore AI isn't a replacement. It lets you compare the
-answers of 7 models before you decide.
-
-**Which AI models are supported?**
-GPT-4o mini (OpenAI), Claude (Anthropic), Gemini (Google), Grok (xAI), Groq,
-DeepSeek and Mistral.
+You still can. NeuralCore AI lets you see the answers of 7 models before you decide which one to trust.
 
 **Is it free?**
-Yes: 20 questions per day without registration until further notice. Paid
-plans start at €9.90/month.
+Yes: 20 questions per day without registration until further notice. Paid plans start at €9.90/month.
+
+---
+
+## Technology
+
+NeuralCore AI is a web application written in Python. Your question is sent to the AI models in parallel; their answers are compared for agreement, checked for contradictions and combined into one answer. The app works in any modern browser on phones and computers.
+
+The source code, the comparison method and the infrastructure are private. This repository presents the product and its public changelog.
 
 ---
 
 ## Roadmap
 
 * Additional AI providers
-* Mobile app (PWA → Google Play / App Store)
 * Expanded language support
-
----
-
-## Project Status
-
-| Component               | Status     |
-| ------------------------ | ---------- |
-| Production Platform      | ✅ Live     |
-| AI Providers              | ✅ 7 Active |
-| Trust Score / Consensus  | ✅ Active   |
-| Conversation Mode         | ✅ Active   |
-| Multilingual Interface   | ✅ Active (10 languages) |
-| Subscription System       | ✅ Active   |
-| Mobile Support            | ✅ Active   |
+* ✅ Already available: install on your phone — the app can be added to your home screen
 
 ---
 
@@ -304,20 +283,12 @@ plans start at €9.90/month.
 
 ---
 
-## Community
+## Links
 
+🚀 Try the app: https://app.neuralcore-ai.com
 🌐 Website: https://neuralcore-ai.com
-🚀 Application: https://app.neuralcore-ai.com
 💼 LinkedIn: https://www.linkedin.com/company/neuralcoreai
 📘 Facebook: https://www.facebook.com/neuralcoreai
-🐙 GitHub: https://github.com/kelt14-debug/neuralcore-ai-public
-
----
-
-## About
-
-NeuralCore AI sends one question to 7 AI models at once and shows where they
-agree. Agreement between models is not proof.
 
 ---
 
