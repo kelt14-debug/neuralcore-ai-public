@@ -168,6 +168,12 @@ plans start at €9.90/month.
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.85
+- New: AI now has a face. Our new assistant greets you on the start screen. Ask by typing or simply by speaking, and it reads the answer back to you while 7 AI models (GPT-4o mini, Claude, Gemini, Grok, Groq, DeepSeek and Mistral) work on your question in the background. It then shows where the models agree and where they differ, so you get one clear answer instead of seven. It feels like talking to someone rather than filling in a form, on your phone or computer, in 10 languages.
+- New: sign in or create an account right on the assistant screen, also in the app added to your phone's home screen.
+- Improved: the assistant answers faster. While the 7 models are still being compared, it shows a first answer from one model, clearly marked as not yet checked.
+- Updated: our privacy policy now explains voice questions. Your browser turns your voice into text, and your voice is not sent to our server.
+
 ## v0.9.78
 - Improved: in the app, the attachment button and the labels under each model's answer now appear in your language, in all 10 languages.
 - Fixed: the Slovak and Hungarian plan descriptions and the welcome email showed an outdated free allowance. They now show the current one.
