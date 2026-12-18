@@ -147,6 +147,11 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.91
+- Our homepage now shows the assistant right away: tap an example question or type your own and it opens straight in the app.
+- New example questions that are actually worth comparing across 7 AI models.
+- The app headline is now translated in all 10 languages.
+
 ## v0.9.85
 - New: AI now has a face. Our new assistant greets you on the start screen. Ask by typing or simply by speaking, and it reads the answer back to you while 7 AI models (GPT-4o mini, Claude, Gemini, Grok, Groq, DeepSeek and Mistral) work on your question in the background. It then shows where the models agree and where they differ, so you get one clear answer instead of seven. It feels like talking to someone rather than filling in a form, on your phone or computer, in 10 languages.
 - New: sign in or create an account right on the assistant screen, also in the app added to your phone's home screen.
