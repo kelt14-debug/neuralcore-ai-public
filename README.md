@@ -147,6 +147,10 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.95
+- Improved: every question now goes to all 7 AI models, so you always see where they agree and where they differ. Questions about people, books or quotes are answered normally.
+- Improved: when you ask the assistant to find or show you something, it always searches the web.
+
 ## v0.9.91
 - Our homepage now shows the assistant right away: tap an example question or type your own and it opens straight in the app.
 - New example questions that are actually worth comparing across 7 AI models.

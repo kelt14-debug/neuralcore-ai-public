@@ -198,3 +198,8 @@ entries:
       - "Our homepage now shows the assistant right away: tap an example question or type your own and it opens straight in the app."
       - "New example questions that are actually worth comparing across 7 AI models."
       - "The app headline is now translated in all 10 languages."
+  - version: "0.9.95"
+    date: "2026-12-18"
+    summary:
+      - "Improved: every question now goes to all 7 AI models, so you always see where they agree and where they differ. Questions about people, books or quotes are answered normally."
+      - "Improved: when you ask the assistant to find or show you something, it always searches the web."
