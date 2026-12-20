@@ -147,6 +147,12 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.98
+- New: you can now attach a photo, PDF or other file right on the assistant screen and ask your question about it. Send it without a question and you get a short summary.
+- New: after switching to the classic view, one tap takes you back to the assistant.
+- Improved: Word tables, scanned PDFs and text files saved on Windows are now read on the assistant screen.
+- Fixed: answers about an attached file no longer claim that the file was not available.
+
 ## v0.9.95
 - Improved: every question now goes to all 7 AI models, so you always see where they agree and where they differ. Questions about people, books or quotes are answered normally.
 - Improved: when you ask the assistant to find or show you something, it always searches the web.
