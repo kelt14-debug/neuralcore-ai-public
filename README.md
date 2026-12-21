@@ -53,8 +53,17 @@ The answers are compared for meaning, not just wording. You see the agreement be
 ### 🎙️ Voice AI assistant
 Ask by voice and listen to the answer. Your browser turns your voice into text, and your voice is not sent to our server. The assistant reads a short version aloud and you can play the full answer with one tap.
 
-### ⚡ First answer fast, verified answer next
+### ⚡ First answer fast, combined answer next
 While the 7 models are still being compared, the assistant shows a first answer from one model, clearly marked as not checked yet. It is replaced by the combined, checked answer as soon as it is ready.
+
+### 📎 Ask about a photo or document
+Attach a photo, PDF, Word, Excel or text file (up to 10 MB) and ask your question about it.
+
+### 🔬 In-depth answer (Pro and Business)
+One tap sends the models' answers through another check for mistakes and gives you a detailed write-up: the conclusion, the reasons, where the models agreed, where they differed and what to verify.
+
+### ⬇️ Download answers (Classic, Pro and Business)
+Save an answer as a PDF or Word file.
 
 ### 🌍 10 languages
 Slovak, Czech, English, German, Polish, French, Russian, Spanish, Hungarian and Italian. The answer comes in the language of your question.
@@ -95,12 +104,14 @@ Prefer a detailed layout? The classic view shows each model's individual answer 
 
 ## Pricing
 
-| Plan     | Price        | Questions per day | AI models |
-| -------- | ------------ | ----------------- | --------- |
-| Free     | €0           | 20                | 7         |
-| Classic  | €9.90/month  | 25                | 7         |
-| Pro      | €19.90/month | 50                | 7         |
-| Business | €39.90/month | 150               | 7         |
+| Plan     | Price        | Questions per day | AI models | PDF and Word download | In-depth answers per day |
+| -------- | ------------ | ----------------- | --------- | --------------------- | ------------------------ |
+| Free     | €0           | 20                | 7         | –                     | –                        |
+| Classic  | €9.90/month  | 25                | 7         | Yes                   | –                        |
+| Pro      | €19.90/month | 50                | 7         | Yes                   | 5                        |
+| Business | €39.90/month | 150               | 7         | Yes                   | 15                       |
+
+A paid plan is a one-time payment for 31 days. It does not renew by itself; afterwards your account returns to the free plan. An in-depth answer also counts as one question.
 
 No credit card needed for the free plan. Without registration — 20 questions per day until further notice.
 
@@ -147,6 +158,12 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.101
+- New: in-depth answers for Pro and Business. One tap sends the models' answers through another check for mistakes and gives you a detailed write-up with the conclusion, the reasons, where the models differed and what to verify.
+- New: download an answer as a PDF or Word file with the Classic, Pro and Business plans, on the assistant screen and in the classic view.
+- Improved: plan descriptions on our website and in the app now say exactly what each plan includes. A paid plan lasts 31 days and does not renew by itself.
+- Improved: your account menu now shows the date your paid plan ends.
+
 ## v0.9.98
 - New: you can now attach a photo, PDF or other file right on the assistant screen and ask your question about it. Send it without a question and you get a short summary.
 - New: after switching to the classic view, one tap takes you back to the assistant.

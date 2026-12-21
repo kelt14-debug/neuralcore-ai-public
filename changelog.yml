@@ -211,3 +211,11 @@ entries:
       - "New: after switching to the classic view, one tap takes you back to the assistant."
       - "Improved: Word tables, scanned PDFs and text files saved on Windows are now read on the assistant screen."
       - "Fixed: answers about an attached file no longer claim that the file was not available."
+
+  - version: "0.9.101"
+    date: "2026-12-20"
+    summary:
+      - "New: in-depth answers for Pro and Business. One tap sends the models' answers through another check for mistakes and gives you a detailed write-up with the conclusion, the reasons, where the models differed and what to verify."
+      - "New: download an answer as a PDF or Word file with the Classic, Pro and Business plans, on the assistant screen and in the classic view."
+      - "Improved: plan descriptions on our website and in the app now say exactly what each plan includes. A paid plan lasts 31 days and does not renew by itself."
+      - "Improved: your account menu now shows the date your paid plan ends."
