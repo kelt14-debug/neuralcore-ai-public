@@ -158,6 +158,11 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.104
+- New: four plain-language guides on our website: ChatGPT vs Claude, whether AI can be wrong, using AI without registration, and what to do when ChatGPT is not working. Available in all 10 languages.
+- Improved: the assistant start screen is cleaner, with a single attach button, and the question box lines up neatly on computers.
+- Improved: security hardening behind the scenes.
+
 ## v0.9.101
 - New: in-depth answers for Pro and Business. One tap sends the models' answers through another check for mistakes and gives you a detailed write-up with the conclusion, the reasons, where the models differed and what to verify.
 - New: download an answer as a PDF or Word file with the Classic, Pro and Business plans, on the assistant screen and in the classic view.

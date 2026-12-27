@@ -219,3 +219,10 @@ entries:
       - "New: download an answer as a PDF or Word file with the Classic, Pro and Business plans, on the assistant screen and in the classic view."
       - "Improved: plan descriptions on our website and in the app now say exactly what each plan includes. A paid plan lasts 31 days and does not renew by itself."
       - "Improved: your account menu now shows the date your paid plan ends."
+
+  - version: "0.9.104"
+    date: "2026-12-25"
+    summary:
+      - "New: four plain-language guides on our website: ChatGPT vs Claude, whether AI can be wrong, using AI without registration, and what to do when ChatGPT is not working. Available in all 10 languages."
+      - "Improved: the assistant start screen is cleaner, with a single attach button, and the question box lines up neatly on computers."
+      - "Improved: security hardening behind the scenes."
