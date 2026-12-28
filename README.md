@@ -111,7 +111,7 @@ Prefer a detailed layout? The classic view shows each model's individual answer 
 | Pro      | €19.90/month | 50                | 7         | Yes                   | 5                        |
 | Business | €39.90/month | 150               | 7         | Yes                   | 15                       |
 
-A paid plan is a one-time payment for 31 days. It does not renew by itself; afterwards your account returns to the free plan. An in-depth answer also counts as one question.
+A paid plan is a one-time payment for one calendar month. It does not renew by itself; afterwards your account returns to the free plan. An in-depth answer also counts as one question.
 
 No credit card needed for the free plan. Without registration — 20 questions per day until further notice.
 
@@ -158,6 +158,11 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.106
+- Improved: a paid plan now lasts one calendar month from the day of payment instead of 31 days. It still does not renew by itself.
+- Improved: the pricing section now says clearly that paid plans do not renew automatically, and our terms have been updated to match.
+- Improved: when fewer than 7 models answer, we now show how many did and why the others are not part of the comparison.
+
 ## v0.9.104
 - New: four plain-language guides on our website: ChatGPT vs Claude, whether AI can be wrong, using AI without registration, and what to do when ChatGPT is not working. Available in all 10 languages.
 - Improved: the assistant start screen is cleaner, with a single attach button, and the question box lines up neatly on computers.

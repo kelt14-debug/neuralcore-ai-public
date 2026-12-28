@@ -226,3 +226,10 @@ entries:
       - "New: four plain-language guides on our website: ChatGPT vs Claude, whether AI can be wrong, using AI without registration, and what to do when ChatGPT is not working. Available in all 10 languages."
       - "Improved: the assistant start screen is cleaner, with a single attach button, and the question box lines up neatly on computers."
       - "Improved: security hardening behind the scenes."
+
+  - version: "0.9.106"
+    date: "2026-12-28"
+    summary:
+      - "Improved: a paid plan now lasts one calendar month from the day of payment instead of 31 days. It still does not renew by itself."
+      - "Improved: the pricing section now says clearly that paid plans do not renew automatically, and our terms have been updated to match."
+      - "Improved: when fewer than 7 models answer, we now show how many did and why the others are not part of the comparison."
