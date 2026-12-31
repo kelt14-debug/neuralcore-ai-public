@@ -238,3 +238,8 @@ entries:
     date: "2026-12-30"
     summary:
       - "Improved: when the models disagree so much that you get a single model's answer, the note can now also name one point they disagree on. Available in all 10 languages."
+
+  - version: "0.9.108"
+    date: "2026-12-31"
+    summary:
+      - "Fixed: choosing a paid plan without being signed in now takes you to sign up or log in, and then on to plan selection."

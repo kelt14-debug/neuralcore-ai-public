@@ -158,6 +158,9 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.108
+- Fixed: choosing a paid plan without being signed in now takes you to sign up or log in, and then on to plan selection.
+
 ## v0.9.107
 - Improved: when the models disagree so much that you get a single model's answer, the note can now also name one point they disagree on. Available in all 10 languages.
 
