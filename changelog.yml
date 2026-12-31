@@ -233,3 +233,8 @@ entries:
       - "Improved: a paid plan now lasts one calendar month from the day of payment instead of 31 days. It still does not renew by itself."
       - "Improved: the pricing section now says clearly that paid plans do not renew automatically, and our terms have been updated to match."
       - "Improved: when fewer than 7 models answer, we now show how many did and why the others are not part of the comparison."
+
+  - version: "0.9.107"
+    date: "2026-12-30"
+    summary:
+      - "Improved: when the models disagree so much that you get a single model's answer, the note can now also name one point they disagree on. Available in all 10 languages."

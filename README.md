@@ -158,6 +158,9 @@ The source code, the comparison method and the infrastructure are private. This 
 ## Recent Updates
 
 <!-- CHANGELOG:START -->
+## v0.9.107
+- Improved: when the models disagree so much that you get a single model's answer, the note can now also name one point they disagree on. Available in all 10 languages.
+
 ## v0.9.106
 - Improved: a paid plan now lasts one calendar month from the day of payment instead of 31 days. It still does not renew by itself.
 - Improved: the pricing section now says clearly that paid plans do not renew automatically, and our terms have been updated to match.
